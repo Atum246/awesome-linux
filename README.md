@@ -380,6 +380,7 @@ You might also be interested in checking out [awesome-shell](https://github.com/
 * [nano](http://www.nano-editor.org) - Simple to use text editor.
 * [photorec](http://www.cgsecurity.org/wiki/PhotoRec) - Useful tool for restoring deleted files.
 * [ranger](https://github.com/ranger/ranger) - Vim-inspired file manager for the console.
+* [RAMUP](https://github.com/Atum246/ramup) - Advanced VPS memory extension engine. Extends RAM for free using ZRAM, smart swap, and kernel tuning.
 * [screenFetch](https://github.com/KittyKatt/screenFetch) - Fetches system/theme information in terminal.
 * [shellcheck](https://github.com/koalaman/shellcheck) - Static analysis tool for shell scripts.
 * [speed-test](https://github.com/sindresorhus/speed-test) - Test your Internet connection speed and ping using [speedtest.net](http://www.speedtest.net/).
